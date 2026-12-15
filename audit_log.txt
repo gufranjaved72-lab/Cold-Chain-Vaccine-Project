@@ -1,0 +1,40 @@
+T0001|admin|LOGIN-FAIL|Wrong password
+T0002|viewer|LOGIN|Successful login
+T0003|viewer|PASSWORD-CHANGE|Forced password update
+T0004|admin|LOGIN-FAIL|Wrong password
+T0005|admin|LOGIN|Successful login
+T0006|admin|LOGIN|Successful login
+T0007|admin|LOGIN|Successful login
+T0008|admin|LOGIN-FAIL|Wrong password
+T0009|admin|LOGIN-FAIL|Wrong password
+T0010|admin|LOCKED|Three failed attempts
+T0011|admin|LOCKED|Login refused for locked account
+T0012|gufran|LOGIN-FAIL|Unknown username
+T0013|admin|LOCKED|Login refused for locked account
+T0014|viewer|LOGIN-FAIL|Wrong password
+T0015|gufran123|LOGIN-FAIL|Unknown username
+T0016|admin|LOCKED|Login refused for locked account
+T0017|A|LOGIN-FAIL|Unknown username
+T0018|admin|LOGIN-LOCKED|Login refused for locked account
+T0019|store1|LOGIN|Successful login
+T0020|store1|EXIT|Application closed by user
+T0021|Username:|LOGIN-FAIL|Unknown username
+T0022|Password:|LOGIN-FAIL|Unknown username
+T0023|ColdNet|LOGIN-FAIL|Unknown username
+T0024|admin|LOGIN-LOCKED|Login refused for locked account
+T0025|ADMIN|LOGIN-FAIL|Unknown username
+T0026|Username:|LOGIN-FAIL|Unknown username
+T0027|Password:|LOGIN-FAIL|Unknown username
+T0028|ColdNet|LOGIN-FAIL|Unknown username
+T0029|admin|LOGIN-LOCKED|Login refused for locked account
+T0030|ADMIN|LOGIN-FAIL|Unknown username
+T0031|Username:|LOGIN-FAIL|Unknown username
+T0032|Password:|LOGIN-FAIL|Unknown username
+T0033|ColdNet|LOGIN-FAIL|Unknown username
+T0034|admin|LOGIN-LOCKED|Login refused for locked account
+T0035|gufranjaved|LOGIN-FAIL|Unknown username
+T0036|ghufranjaved|LOGIN-FAIL|Unknown username
+T0037|admin|LOCKED|login refused, account locked
+T0038|admin|LOCKED|login refused, account locked
+T0039|viewer|LOGIN-FAIL|wrong password, failed attempts 2
+T0040|viewer|LOGIN|role V
